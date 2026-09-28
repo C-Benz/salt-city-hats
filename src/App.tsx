@@ -2,13 +2,13 @@ import { useRef, useState } from "react";
 import { siteConfig } from "./siteConfig";
 
 const hats = [
-  { name: "Salt", description: "Cool light grey", image: "/assets/hat-color-salt-v3.png" },
-  { name: "Bone", description: "Warm natural beige", image: "/assets/hat-color-bone-v2.png" },
-  { name: "Fossil", description: "Warm taupe", image: "/assets/hat-color-fossil-v5.png" },
-  { name: "Canyon", description: "Deep brown", image: "/assets/hat-color-canyon-v3.png" },
-  { name: "Wheat", description: "Golden tan", image: "/assets/hat-color-wheat-v5.png" },
-  { name: "Juniper", description: "Moss olive", image: "/assets/hat-color-juniper-v3.png" },
-  { name: "Black", description: "Soft black", image: "/assets/hat-color-black.png" },
+  { name: "Salt", description: "Cool light grey", image: "/assets/hat-color-salt-v3.webp" },
+  { name: "Bone", description: "Warm natural beige", image: "/assets/hat-color-bone-v2.webp" },
+  { name: "Fossil", description: "Warm taupe", image: "/assets/hat-color-fossil-v5.webp" },
+  { name: "Canyon", description: "Deep brown", image: "/assets/hat-color-canyon-v3.webp" },
+  { name: "Wheat", description: "Golden tan", image: "/assets/hat-color-wheat-v5.webp" },
+  { name: "Juniper", description: "Moss olive", image: "/assets/hat-color-juniper-v3.webp" },
+  { name: "Black", description: "Soft black", image: "/assets/hat-color-black.webp" },
 ] as const;
 
 function Arrow({ direction = "right" }: { direction?: "left" | "right" }) {
@@ -65,7 +65,7 @@ function Hero() {
     <section className="hero" id="top" aria-labelledby="hero-title">
       <img
         className="hero__image"
-        src="/assets/hero-clean.png"
+        src="/assets/hero-clean.jpg"
         alt="A man in a dark Western hat and modern streetwear seated against concrete architecture with the Wasatch mountains behind him"
         fetchPriority="high"
       />
@@ -131,7 +131,7 @@ function HatColors() {
           return (
             <article className="hat-card" key={hat.name}>
               <span className="hat-card__number" aria-hidden="true">{number}</span>
-              <img src={hat.image} alt={`${hat.name} Western felt hat`} loading={index > 2 ? "lazy" : "eager"} />
+              <img src={hat.image} alt={`${hat.name} Western felt hat`} loading="lazy" decoding="async" />
               <div className="hat-card__meta">
                 <h3>{hat.name}</h3>
                 <span className="hat-card__rule" />
@@ -157,7 +157,7 @@ function Story() {
         </p>
       </div>
       <figure className="story__image">
-        <img src="/assets/story-wasatch.png" alt="The Wasatch Front rising above Salt Lake City and modern concrete architecture" loading="lazy" />
+        <img src="/assets/story-wasatch.jpg" alt="The Wasatch Front rising above Salt Lake City and modern concrete architecture" loading="lazy" decoding="async" />
       </figure>
     </section>
   );
