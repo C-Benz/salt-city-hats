@@ -1,0 +1,15 @@
+.not-found-page { display: flex; flex-direction: column; min-height: 100svh; }
+.not-found { flex: 1; display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 2rem; padding: clamp(3rem, 6vw, 6rem) var(--space-page); background: var(--color-off-white); }
+.not-found__copy { position: relative; z-index: 1; }
+.not-found h1 { margin: 0; font-family: var(--font-display); font-weight: 400; line-height: 1; letter-spacing: -.025em; text-transform: uppercase; }
+.not-found__code { display: block; font-size: clamp(8rem, 16vw, 15rem); }
+.not-found__title { display: block; margin-top: 1rem; font-size: clamp(2.6rem, 4.5vw, 5rem); }
+.not-found__description { margin: 1.8rem 0; font-size: clamp(1rem, 1.25vw, 1.2rem); line-height: 1.6; }
+.not-found__visual { margin: 0; }
+.not-found__visual img { display: block; width: 100%; height: auto; }
+@media (max-width: 760px) {
+  .not-found { grid-template-columns: 1fr; gap: 3rem; padding-top: 2.5rem; padding-bottom: 2.5rem; }
+  .not-found__code { font-size: clamp(8rem, 32vw, 13rem); }
+  .not-found__title { font-size: clamp(2.3rem, 8vw, 3.5rem); }
+  .not-found__visual { width: 100%; max-width: 32rem; justify-self: center; }
+}
